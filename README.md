@@ -109,3 +109,10 @@ This repository supports an EPITA academic project focused on smart DDoS detecti
 - Document API routes in more detail
 - Expand reproducibility for the ML pipeline
 - Improve dataset handling for public/open-source sharing
+
+### Author
+
+- **Name:** Shyamsundar Sasikumar
+- **Course:** MSc in Computer Security, EPITA, France
+- **Email:** [shyamsundar.sasikumar@gmail.com](mailto:shyamsundar.sasikumar@gmail.com)
+- **Phone:** +33 7 45 60 46 71
